@@ -1,0 +1,30 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.nav-bar {
+    display: flex;
+    background-color: #1F2937;
+    padding: 20px 100px;
+    align-items: center;
+    gap: 20px;
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.header-logo {
+    font-weight: 900;
+    font-size: 24px;
+    margin-right: auto;
+    color: #f9faf8;
+}
+
+a {
+    text-decoration-line: none;
+
+}
