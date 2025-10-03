@@ -7,6 +7,13 @@ body {
     font-family: 'Roboto', sans-serif;
 }
 
+/* NAVBAR */
+
+a, a:visited {
+    text-decoration-line: none;
+    color: #E5E7EB;
+}
+
 .nav-bar {
     display: flex;
     background-color: #1F2937;
@@ -24,7 +31,63 @@ body {
     color: #f9faf8;
 }
 
-a {
-    text-decoration-line: none;
 
+/* THE HERO SECTION */
+
+.hero {
+    display: flex;
+    background-color: #1F2937;
+    color: #f9faf8;
+    padding: 50px 100px;
+    height: auto;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
 }
+
+.heroleft {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    flex-basis: 50%;
+    gap: 15px;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.heroleft h1 {
+    font-size: 48px;
+    color: #f9faf8;
+    weight: 900;
+}
+
+.heroleft p {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.heroleft button {
+    background-color: #3882F6;
+    color: #f9faf8;
+    padding: 8px 25px;
+    width: 100px;
+    border:#3882F6;
+    border-radius: 7px;
+    font-weight: 700;
+}
+
+.heroright {
+    flex-grow: 1;
+}
+
+.imgplace {
+    display: flex;
+    background-color: rgb(118, 118, 118);
+    padding: 70px 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
