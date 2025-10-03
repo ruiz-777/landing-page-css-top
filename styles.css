@@ -88,6 +88,61 @@ a, a:visited {
     justify-content: center;
 }
 
+/* THE SECOND SECTION */
+
+.secondsection {
+    background-color: #f9faf8;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 50px 100px;
+    gap: 20px;
+    color:#1F2937;
+}
+
+.secondsection h2 {
+    align-self: center;
+    font-size: 36px;
+    color:#1F2937;
+    font-weight: 900;
+}
+
+
+.squaresection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.squaresection > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    width: 100px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.square {
+    height: 100px;
+    width: 100px;
+    border: 3px solid #3882F6;
+    border-radius: 7px;
+}
+
+.subtext {
+    width: 100px;
+}
+
+/* THE THIRD SECTION */
+
+.thirdsection {
+    background-color: #E5E7EB;
+    padding: 50px 100px;
+}
+
 
 
 
