@@ -112,6 +112,7 @@ a, a:visited {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .squaresection > div {
@@ -141,8 +142,23 @@ a, a:visited {
 .thirdsection {
     background-color: #E5E7EB;
     padding: 50px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+.signature {
+    font-size: 18px;
+    font-weight: 900;
+    align-self: flex-end;
+}
 
 
 
