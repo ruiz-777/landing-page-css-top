@@ -66,14 +66,23 @@ a, a:visited {
     color: #E5E7EB;
 }
 
-.heroleft button {
+.signup-button,
+.signup-button-second {
     background-color: #3882F6;
     color: #f9faf8;
-    padding: 8px 25px;
+    padding: 8px 10px;
     width: 100px;
-    border:#3882F6;
+    border: 2px solid #3882F6;
     border-radius: 7px;
     font-weight: 700;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:active {
+  background-color: #004085;
 }
 
 .heroright {
@@ -141,7 +150,7 @@ a, a:visited {
 
 .thirdsection {
     background-color: #E5E7EB;
-    padding: 50px 100px;
+    padding: 50px 200px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -160,5 +169,24 @@ a, a:visited {
     align-self: flex-end;
 }
 
+/* THE CTA SECTION */
+
+.ctasection {
+    background-color: #f9faf8;
+    padding: 50px 100px;
+}
+
+.ctasection > div {
+    background-color: #3882F6;
+    color: #f9faf8;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 7px;
+}
+
+.signup-button-second {
+   border-color:#E5E7EB;
+}
 
 
